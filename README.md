@@ -4,7 +4,7 @@
   <img src="jazz_song/score_p1.png" alt="Page 1 of the Brown Sheen Shuffle score" width="760">
 </p>
 
-**Brown Sheen Shuffle** is an original 12-bar jazz-blues song by **sussjb**,
+**Brown Sheen Shuffle** is an original 12-bar jazz-blues song by **sussjb99**,
 written, performed, mixed, and notated entirely with code and neural models —
 no recorded audio, no licensed music, no DAW. The band is synthesized with
 fluidsynth and high-resolution soundfonts, the lead vocal is sung by the
@@ -19,7 +19,7 @@ project inventory.
 - **Form:** 12-bar blues, AAB lyric structure — intro → chorus 1 (vocals) →
   chorus 2 (vocals) → chorus 3 (sung A3/B3, then a tenor-sax solo close) → tag
   (final Bb9 hit, then a big rip-fart to close the song)
-- **Credits:** song by sussjb · performed by "The Brown Sheen Quintet"
+- **Credits:** song by sussjb99 · performed by "The Brown Sheen Quintet"
 
 ## Listen & view
 
@@ -123,7 +123,7 @@ tracking), `pypdf`/`verovio`/`cairosvg` (score tooling).
 
 **System tools:**
 - `ffmpeg` — MP3 encoding in `mix.py` (looked up on `PATH`, with a fallback
-  to `/home/susserj/.local/bin/ffmpeg`)
+  to `/home/userid/.local/bin/ffmpeg`)
 - libfluidsynth + the soundfonts in `jazz_song/soundfonts/` (FluidR3_GM by
   Frank Wen; AVL Blonde Bop HR by Robin Gareus, GPL-2+ — license files
   included). Falls back to the system TimGM6mb soundfont if they are missing.
@@ -151,9 +151,9 @@ This repository is split into two licensing tiers:
   modify, and redistribute them freely — including to produce your own songs
   with the same pipeline. Using the code grants you no rights in the existing
   musical works.
-- **The music — © sussjb, all rights reserved.** "Brown Sheen Shuffle" — the
+- **The music — © sussjb99, all rights reserved.** "Brown Sheen Shuffle" — the
   song, lyrics, audio recordings, scores, and MIDI — is copyright-protected
-  creative work of sussjb. No reuse without prior written permission; see
+  creative work of sussjb99. No reuse without prior written permission; see
   [LICENSE-MUSIC](LICENSE-MUSIC).
 
 Third-party components retain their own licenses:

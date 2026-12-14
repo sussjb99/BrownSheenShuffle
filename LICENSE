@@ -1,12 +1,12 @@
 MIT License
 
-Copyright (c) 2026 sussjb
+Copyright (c) 2026 sussjb99
 
 Scope: this MIT license applies to the source code and pipeline scripts in
 this repository (jazz_song/*.py and associated tooling) — the *methods* used
 to produce the music. It does NOT apply to the musical works themselves
 ("Brown Sheen Shuffle": song, lyrics, audio recordings, scores, MIDI), which
-are copyright © sussjb, all rights reserved — see LICENSE-MUSIC. Using this
+are copyright © sussjb99, all rights reserved — see LICENSE-MUSIC. Using this
 code to produce your own music grants you no rights in the existing works.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy

@@ -241,6 +241,7 @@ LYRICS = open(os.path.join(HERE, "lyrics.txt")).read()
 common = [
     "-metadata", "title=Brown Sheen Shuffle",
     "-metadata", "artist=The Brown Sheen Quintet",
+    "-metadata", "composer=sussjb99",
     "-metadata", "album=Jazz Blues Sessions",
     "-metadata", "genre=Jazz",
     "-metadata", "date=2026",

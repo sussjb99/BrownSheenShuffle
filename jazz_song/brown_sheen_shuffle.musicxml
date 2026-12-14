@@ -6,9 +6,9 @@
   </work>
   <movement-title>Brown Sheen Shuffle</movement-title>
   <identification>
-    <creator type="composer">sussjb</creator>
+    <creator type="composer">sussjb99</creator>
     <encoding>
-      <encoding-date>2026-12-10</encoding-date>
+      <encoding-date>2026-12-14</encoding-date>
       <software>music21 v.10.5.2</software>
       <supports element="beam" type="yes" />
       <supports element="stem" type="yes" />
@@ -22,56 +22,56 @@
     </scaling>
   </defaults>
   <part-list>
-    <score-part id="P1fbd14509abd999d6135fb8edd6555db">
+    <score-part id="P143a3478da728703b3ab9afa1adedc54">
       <part-name>Piano</part-name>
       <part-abbreviation>Pno</part-abbreviation>
-      <score-instrument id="I8dbbb59beed789711aed8223c606c97d">
+      <score-instrument id="I52547399d6078d40ce2f300d5e15888c">
         <instrument-name>Piano</instrument-name>
         <instrument-abbreviation>Pno</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I8dbbb59beed789711aed8223c606c97d">
+      <midi-instrument id="I52547399d6078d40ce2f300d5e15888c">
         <midi-channel>1</midi-channel>
         <midi-program>1</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="Pd40774d7a794886ff7cc066098c27304">
+    <score-part id="Pf5c76e41aa3726c56e421cb9c692aab1">
       <part-name>Bass</part-name>
       <part-abbreviation>Cb</part-abbreviation>
-      <score-instrument id="Ia42414a94fa41e02cbe79e202fed94a6">
+      <score-instrument id="Ia8b57dca8cc7e1e77d0b75e624ed202d">
         <instrument-name>Contrabass</instrument-name>
         <instrument-abbreviation>Cb</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="Ia42414a94fa41e02cbe79e202fed94a6">
+      <midi-instrument id="Ia8b57dca8cc7e1e77d0b75e624ed202d">
         <midi-channel>2</midi-channel>
         <midi-program>44</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="Pfced6dca7473f536ee90271bfe1c5386">
+    <score-part id="P370634b953145e695b26379d6f1a7511">
       <part-name>Tenor Sax</part-name>
       <part-abbreviation>T Sax</part-abbreviation>
-      <score-instrument id="I548738a87ae7dcd8abb30e7ccef8b5dd">
+      <score-instrument id="I6a28116991a6de3eb08c2b0a0993fb9b">
         <instrument-name>Tenor Saxophone</instrument-name>
         <instrument-abbreviation>T Sax</instrument-abbreviation>
       </score-instrument>
-      <midi-instrument id="I548738a87ae7dcd8abb30e7ccef8b5dd">
+      <midi-instrument id="I6a28116991a6de3eb08c2b0a0993fb9b">
         <midi-channel>3</midi-channel>
         <midi-program>67</midi-program>
       </midi-instrument>
     </score-part>
-    <score-part id="P688408ccea245a9e347851c18144a2d5">
+    <score-part id="Pf2455e469f5445f61709bbe6f32f1ef0">
       <part-name>Drums</part-name>
       <part-abbreviation>Perc</part-abbreviation>
-      <score-instrument id="If38dd521407cbbc0e592614ed6dfefc5">
+      <score-instrument id="Iac513801fe967896bf560a13d403d035">
         <instrument-name>Percussion</instrument-name>
         <instrument-abbreviation>Perc</instrument-abbreviation>
       </score-instrument>
     </score-part>
-    <score-part id="Paa7a10173b6c59ba5061e956bad19d33">
+    <score-part id="P6deb96548767e84cd912ed51bcb2eb04">
       <part-name>Vocal</part-name>
     </score-part>
   </part-list>
   <!--=========================== Part 1 ===========================-->
-  <part id="P1fbd14509abd999d6135fb8edd6555db">
+  <part id="P143a3478da728703b3ab9afa1adedc54">
     <!--========================= Measure 1 ==========================-->
     <measure implicit="no" number="1">
       <attributes>
@@ -4614,7 +4614,7 @@
     </measure>
   </part>
   <!--=========================== Part 2 ===========================-->
-  <part id="Pd40774d7a794886ff7cc066098c27304">
+  <part id="Pf5c76e41aa3726c56e421cb9c692aab1">
     <!--========================= Measure 1 ==========================-->
     <measure implicit="no" number="1">
       <attributes>
@@ -6149,7 +6149,7 @@
     </measure>
   </part>
   <!--=========================== Part 3 ===========================-->
-  <part id="Pfced6dca7473f536ee90271bfe1c5386">
+  <part id="P370634b953145e695b26379d6f1a7511">
     <!--========================= Measure 1 ==========================-->
     <measure implicit="no" number="1">
       <attributes>
@@ -7225,7 +7225,7 @@
     </measure>
   </part>
   <!--=========================== Part 4 ===========================-->
-  <part id="P688408ccea245a9e347851c18144a2d5">
+  <part id="Pf2455e469f5445f61709bbe6f32f1ef0">
     <!--========================= Measure 1 ==========================-->
     <measure implicit="no" number="1">
       <attributes>
@@ -13765,7 +13765,7 @@
     </measure>
   </part>
   <!--=========================== Part 5 ===========================-->
-  <part id="Paa7a10173b6c59ba5061e956bad19d33">
+  <part id="P6deb96548767e84cd912ed51bcb2eb04">
     <!--========================= Measure 1 ==========================-->
     <measure implicit="no" number="1">
       <attributes>

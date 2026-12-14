@@ -78,7 +78,7 @@ def make_part(name, instr, clef_obj):
 s = stream.Score()
 s.metadata = metadata.Metadata()
 s.metadata.title = "Brown Sheen Shuffle"
-s.metadata.composer = "sussjb"
+s.metadata.composer = "sussjb99"
 
 # ---- Piano (comping chords) ----
 piano = make_part("Piano", instrument.Piano(), clef.TrebleClef())
