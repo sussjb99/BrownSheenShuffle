@@ -122,8 +122,8 @@ model runtime), `music21` (score building), `parselmouth` (Praat pitch
 tracking), `pypdf`/`verovio`/`cairosvg` (score tooling).
 
 **System tools:**
-- `ffmpeg` — MP3 encoding in `mix.py` (currently expected at
-  `/home/susserj/.local/bin/ffmpeg`; the path is hardcoded there)
+- `ffmpeg` — MP3 encoding in `mix.py` (looked up on `PATH`, with a fallback
+  to `/home/susserj/.local/bin/ffmpeg`)
 - libfluidsynth + the soundfonts in `jazz_song/soundfonts/` (FluidR3_GM by
   Frank Wen; AVL Blonde Bop HR by Robin Gareus, GPL-2+ — license files
   included). Falls back to the system TimGM6mb soundfont if they are missing.
@@ -144,9 +144,20 @@ BrownSheenShuffle/
 
 ## License
 
-- **The song, lyrics, arrangement, and pipeline scripts** — © sussjb. All
-  rights reserved until a project license is chosen (see the repository root
-  for the `LICENSE` file once added).
+This repository is split into two licensing tiers:
+
+- **Code & methods — MIT.** The pipeline scripts (`jazz_song/*.py`) and
+  tooling are licensed under the MIT License (see [LICENSE](LICENSE)): use,
+  modify, and redistribute them freely — including to produce your own songs
+  with the same pipeline. Using the code grants you no rights in the existing
+  musical works.
+- **The music — © sussjb, all rights reserved.** "Brown Sheen Shuffle" — the
+  song, lyrics, audio recordings, scores, and MIDI — is copyright-protected
+  creative work of sussjb. No reuse without prior written permission; see
+  [LICENSE-MUSIC](LICENSE-MUSIC).
+
+Third-party components retain their own licenses:
+
 - **Closing fart SFX** (`jazz_song/fart_realistic.wav`) — "Flatulence" by
   JohnSumisu, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/),
   via Wikimedia Commons; trimmed/normalized.

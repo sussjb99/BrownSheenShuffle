@@ -9,10 +9,10 @@ The band bus preserves the previous band.wav's level (peak-normalized to the
 same -1 dBFS) and length (100.0 s, events starting at t=0), so vocal
 placement stays in sync.
 """
-import math, os, subprocess, wave
+import math, os, shutil, subprocess, wave
 import numpy as np
 
-FFMPEG = "/home/susserj/.local/bin/ffmpeg"
+FFMPEG = shutil.which("ffmpeg") or "/home/susserj/.local/bin/ffmpeg"
 SR = 44100
 HERE = os.path.dirname(os.path.abspath(__file__))
 
