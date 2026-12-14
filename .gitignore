@@ -1,0 +1,27 @@
+# Python environment (2.2 GB — recreate with pip; see README "Large files")
+venv/
+
+# Neural vocal model (3.1 GB — download ModelsLab/omnivoice-singing from HF)
+voice/
+
+# MuseScore toolchain (~766 MB — re-download MuseScore 4.7 and extract)
+jazz_song/squashfs-root/
+jazz_song/musescore.AppImage
+
+# Soundfonts (FluidR3_GM 148 MB exceeds GitHub's 100 MB file limit;
+# licenses are committed in jazz_song/soundfonts/)
+jazz_song/soundfonts/*.sf2
+
+# Generated audio intermediates — regenerate via the pipeline (see README).
+# The fart SFX is a committed input asset, so it is kept.
+jazz_song/*.wav
+jazz_song/vocal_omnivoice/
+jazz_song/vocal_omnivoice_cleanmale/
+jazz_song/backup_pre_upgrade/
+!jazz_song/fart_realistic.wav
+
+# Python / OS clutter
+__pycache__/
+*.pyc
+*.log
+.DS_Store

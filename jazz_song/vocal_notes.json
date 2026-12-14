@@ -1,0 +1,895 @@
+{
+ "A1": {
+  "key": "A1",
+  "bar": 2,
+  "lyrics": "My ass is making noises I don't know what to do",
+  "syllables": [
+   "My",
+   "ass",
+   "is",
+   "mak",
+   "ing",
+   "noi",
+   "ses",
+   "I",
+   "don't",
+   "know",
+   "what",
+   "to",
+   "do"
+  ],
+  "notes": [
+   {
+    "bar": 2,
+    "beat": 0.0,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "My"
+   },
+   {
+    "bar": 2,
+    "beat": 0.5,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "ass"
+   },
+   {
+    "bar": 2,
+    "beat": 1.25,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "is"
+   },
+   {
+    "bar": 2,
+    "beat": 1.5,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "mak"
+   },
+   {
+    "bar": 2,
+    "beat": 2.25,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "ing"
+   },
+   {
+    "bar": 2,
+    "beat": 2.5,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "noi"
+   },
+   {
+    "bar": 3,
+    "beat": 0.25,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "ses"
+   },
+   {
+    "bar": 3,
+    "beat": 0.5,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "I"
+   },
+   {
+    "bar": 3,
+    "beat": 1.0,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "don't"
+   },
+   {
+    "bar": 3,
+    "beat": 1.25,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "know"
+   },
+   {
+    "bar": 3,
+    "beat": 1.75,
+    "dur": 0.25,
+    "midi": 43,
+    "syllable": "what"
+   },
+   {
+    "bar": 3,
+    "beat": 2.0,
+    "dur": 0.25,
+    "midi": 43,
+    "syllable": "to"
+   }
+  ]
+ },
+ "A1p": {
+  "key": "A1p",
+  "bar": 6,
+  "lyrics": "It's making quite a ruckus, it could happen to you",
+  "syllables": [
+   "It's",
+   "mak",
+   "ing",
+   "quite",
+   "a",
+   "ruck",
+   "us,",
+   "it",
+   "could",
+   "hap",
+   "pen",
+   "to",
+   "you"
+  ],
+  "notes": [
+   {
+    "bar": 6,
+    "beat": 0.0,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "It's"
+   },
+   {
+    "bar": 6,
+    "beat": 0.5,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "mak"
+   },
+   {
+    "bar": 6,
+    "beat": 1.25,
+    "dur": 0.25,
+    "midi": 46,
+    "syllable": "ing"
+   },
+   {
+    "bar": 6,
+    "beat": 2.5,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "quite"
+   },
+   {
+    "bar": 6,
+    "beat": 3.25,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "a"
+   },
+   {
+    "bar": 6,
+    "beat": 3.5,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "ruck"
+   },
+   {
+    "bar": 7,
+    "beat": 1.25,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "us,"
+   },
+   {
+    "bar": 7,
+    "beat": 2.5,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "it"
+   },
+   {
+    "bar": 7,
+    "beat": 3.25,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "could"
+   },
+   {
+    "bar": 7,
+    "beat": 3.5,
+    "dur": 0.25,
+    "midi": 42,
+    "syllable": "hap"
+   }
+  ]
+ },
+ "B1": {
+  "key": "B1",
+  "bar": 10,
+  "lyrics": "I'm gonna find a corner and let it all come out",
+  "syllables": [
+   "I'm",
+   "gon",
+   "na",
+   "find",
+   "a",
+   "cor",
+   "ner",
+   "and",
+   "let",
+   "it",
+   "all",
+   "come",
+   "out"
+  ],
+  "notes": [
+   {
+    "bar": 10,
+    "beat": 0.0,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "I'm"
+   },
+   {
+    "bar": 10,
+    "beat": 0.5,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "gon"
+   },
+   {
+    "bar": 10,
+    "beat": 1.25,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "na"
+   },
+   {
+    "bar": 10,
+    "beat": 1.5,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "find"
+   },
+   {
+    "bar": 10,
+    "beat": 1.75,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "a"
+   },
+   {
+    "bar": 10,
+    "beat": 2.5,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "cor"
+   },
+   {
+    "bar": 10,
+    "beat": 3.5,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "ner"
+   },
+   {
+    "bar": 10,
+    "beat": 3.75,
+    "dur": 0.25,
+    "midi": 43,
+    "syllable": "and"
+   },
+   {
+    "bar": 11,
+    "beat": 0.0,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "let"
+   },
+   {
+    "bar": 11,
+    "beat": 0.25,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "it"
+   },
+   {
+    "bar": 11,
+    "beat": 1.0,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "all"
+   },
+   {
+    "bar": 11,
+    "beat": 2.0,
+    "dur": 0.25,
+    "midi": 43,
+    "syllable": "come"
+   }
+  ]
+ },
+ "A2": {
+  "key": "A2",
+  "bar": 14,
+  "lyrics": "My baby left me with her face looking kinda green",
+  "syllables": [
+   "My",
+   "ba",
+   "by",
+   "left",
+   "me",
+   "with",
+   "her",
+   "face",
+   "look",
+   "ing",
+   "kin",
+   "da",
+   "green"
+  ],
+  "notes": [
+   {
+    "bar": 14,
+    "beat": 0.0,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "My"
+   },
+   {
+    "bar": 14,
+    "beat": 0.25,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "ba"
+   },
+   {
+    "bar": 14,
+    "beat": 0.5,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "by"
+   },
+   {
+    "bar": 14,
+    "beat": 0.75,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "left"
+   },
+   {
+    "bar": 14,
+    "beat": 1.5,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "me"
+   },
+   {
+    "bar": 14,
+    "beat": 2.0,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "with"
+   },
+   {
+    "bar": 14,
+    "beat": 2.75,
+    "dur": 0.25,
+    "midi": 43,
+    "syllable": "her"
+   },
+   {
+    "bar": 15,
+    "beat": 0.5,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "face"
+   },
+   {
+    "bar": 15,
+    "beat": 1.0,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "look"
+   },
+   {
+    "bar": 15,
+    "beat": 1.5,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "ing"
+   },
+   {
+    "bar": 15,
+    "beat": 2.0,
+    "dur": 0.25,
+    "midi": 43,
+    "syllable": "kin"
+   },
+   {
+    "bar": 15,
+    "beat": 2.5,
+    "dur": 0.25,
+    "midi": 42,
+    "syllable": "da"
+   }
+  ]
+ },
+ "A2p": {
+  "key": "A2p",
+  "bar": 18,
+  "lyrics": "I said to my baby, I hope my pants don't show a brownn sheen",
+  "syllables": [
+   "I",
+   "said",
+   "to",
+   "my",
+   "bab",
+   "y,",
+   "I",
+   "hope",
+   "my",
+   "pants",
+   "don't",
+   "show",
+   "a",
+   "brownn",
+   "sheen"
+  ],
+  "notes": [
+   {
+    "bar": 18,
+    "beat": 0.5,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "I"
+   },
+   {
+    "bar": 18,
+    "beat": 1.0,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "said"
+   },
+   {
+    "bar": 18,
+    "beat": 1.25,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "to"
+   },
+   {
+    "bar": 18,
+    "beat": 1.5,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "my"
+   },
+   {
+    "bar": 18,
+    "beat": 3.25,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "bab"
+   },
+   {
+    "bar": 18,
+    "beat": 3.75,
+    "dur": 0.25,
+    "midi": 47,
+    "syllable": "y,"
+   },
+   {
+    "bar": 19,
+    "beat": 0.0,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "I"
+   },
+   {
+    "bar": 19,
+    "beat": 0.75,
+    "dur": 0.25,
+    "midi": 42,
+    "syllable": "hope"
+   },
+   {
+    "bar": 19,
+    "beat": 1.5,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "my"
+   },
+   {
+    "bar": 19,
+    "beat": 2.0,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "pants"
+   },
+   {
+    "bar": 19,
+    "beat": 2.75,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "don't"
+   },
+   {
+    "bar": 19,
+    "beat": 3.25,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "show"
+   }
+  ]
+ },
+ "B2": {
+  "key": "B2",
+  "bar": 22,
+  "lyrics": "Baby I Gonna drop the trumpet and just let it all out",
+  "syllables": [
+   "Ba",
+   "by",
+   "I",
+   "Gon",
+   "na",
+   "drop",
+   "the",
+   "trum",
+   "pet",
+   "and",
+   "just",
+   "let",
+   "it",
+   "all",
+   "out"
+  ],
+  "notes": [
+   {
+    "bar": 22,
+    "beat": 0.0,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "Ba"
+   },
+   {
+    "bar": 22,
+    "beat": 1.25,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "by"
+   },
+   {
+    "bar": 22,
+    "beat": 1.5,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "I"
+   },
+   {
+    "bar": 22,
+    "beat": 2.0,
+    "dur": 0.25,
+    "midi": 43,
+    "syllable": "Gon"
+   },
+   {
+    "bar": 22,
+    "beat": 2.5,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "na"
+   },
+   {
+    "bar": 22,
+    "beat": 3.5,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "drop"
+   },
+   {
+    "bar": 23,
+    "beat": 0.75,
+    "dur": 0.25,
+    "midi": 43,
+    "syllable": "the"
+   },
+   {
+    "bar": 23,
+    "beat": 1.0,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "trum"
+   },
+   {
+    "bar": 23,
+    "beat": 1.75,
+    "dur": 0.25,
+    "midi": 43,
+    "syllable": "pet"
+   },
+   {
+    "bar": 23,
+    "beat": 2.0,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "and"
+   },
+   {
+    "bar": 23,
+    "beat": 2.5,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "just"
+   },
+   {
+    "bar": 23,
+    "beat": 2.75,
+    "dur": 0.25,
+    "midi": 43,
+    "syllable": "let"
+   },
+   {
+    "bar": 23,
+    "beat": 3.0,
+    "dur": 0.25,
+    "midi": 42,
+    "syllable": "it"
+   }
+  ]
+ },
+ "A3": {
+  "key": "A3",
+  "bar": 26,
+  "lyrics": "If I'd a known before what my ass was going to do",
+  "syllables": [
+   "If",
+   "I'd",
+   "a",
+   "known",
+   "bef",
+   "ore",
+   "what",
+   "my",
+   "ass",
+   "was",
+   "going",
+   "to",
+   "do"
+  ],
+  "notes": [
+   {
+    "bar": 26,
+    "beat": 0.5,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "If"
+   },
+   {
+    "bar": 26,
+    "beat": 0.75,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "I'd"
+   },
+   {
+    "bar": 26,
+    "beat": 1.0,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "a"
+   },
+   {
+    "bar": 26,
+    "beat": 1.25,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "known"
+   },
+   {
+    "bar": 26,
+    "beat": 1.5,
+    "dur": 0.25,
+    "midi": 48,
+    "syllable": "bef"
+   },
+   {
+    "bar": 26,
+    "beat": 2.75,
+    "dur": 0.25,
+    "midi": 43,
+    "syllable": "ore"
+   },
+   {
+    "bar": 26,
+    "beat": 3.25,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "what"
+   },
+   {
+    "bar": 26,
+    "beat": 3.5,
+    "dur": 0.25,
+    "midi": 43,
+    "syllable": "my"
+   },
+   {
+    "bar": 27,
+    "beat": 0.0,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "ass"
+   },
+   {
+    "bar": 27,
+    "beat": 0.75,
+    "dur": 0.25,
+    "midi": 43,
+    "syllable": "was"
+   },
+   {
+    "bar": 27,
+    "beat": 1.25,
+    "dur": 0.25,
+    "midi": 43,
+    "syllable": "going"
+   },
+   {
+    "bar": 27,
+    "beat": 1.5,
+    "dur": 0.25,
+    "midi": 43,
+    "syllable": "to"
+   },
+   {
+    "bar": 27,
+    "beat": 2.25,
+    "dur": 0.25,
+    "midi": 43,
+    "syllable": "do"
+   }
+  ]
+ },
+ "B3": {
+  "key": "B3",
+  "bar": 30,
+  "lyrics": "I would have planned much better and tried to find the location of the lou",
+  "syllables": [
+   "I",
+   "would",
+   "have",
+   "plan",
+   "ned",
+   "much",
+   "bet",
+   "ter",
+   "and",
+   "tried",
+   "to",
+   "find",
+   "the",
+   "loc",
+   "ati",
+   "on",
+   "of",
+   "the",
+   "lou"
+  ],
+  "notes": [
+   {
+    "bar": 30,
+    "beat": 0.0,
+    "dur": 0.25,
+    "midi": 47,
+    "syllable": "I"
+   },
+   {
+    "bar": 30,
+    "beat": 0.25,
+    "dur": 0.25,
+    "midi": 46,
+    "syllable": "would"
+   },
+   {
+    "bar": 30,
+    "beat": 0.5,
+    "dur": 0.25,
+    "midi": 46,
+    "syllable": "have"
+   },
+   {
+    "bar": 30,
+    "beat": 1.0,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "plan"
+   },
+   {
+    "bar": 30,
+    "beat": 1.75,
+    "dur": 0.25,
+    "midi": 46,
+    "syllable": "ned"
+   },
+   {
+    "bar": 30,
+    "beat": 2.0,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "much"
+   },
+   {
+    "bar": 30,
+    "beat": 2.5,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "bet"
+   },
+   {
+    "bar": 30,
+    "beat": 3.5,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "ter"
+   },
+   {
+    "bar": 31,
+    "beat": 0.75,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "and"
+   },
+   {
+    "bar": 31,
+    "beat": 1.5,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "tried"
+   },
+   {
+    "bar": 31,
+    "beat": 2.5,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "to"
+   },
+   {
+    "bar": 31,
+    "beat": 2.75,
+    "dur": 0.25,
+    "midi": 45,
+    "syllable": "find"
+   },
+   {
+    "bar": 31,
+    "beat": 3.25,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "the"
+   },
+   {
+    "bar": 31,
+    "beat": 3.5,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "loc"
+   },
+   {
+    "bar": 32,
+    "beat": 0.25,
+    "dur": 0.25,
+    "midi": 46,
+    "syllable": "ati"
+   },
+   {
+    "bar": 32,
+    "beat": 1.25,
+    "dur": 0.25,
+    "midi": 44,
+    "syllable": "on"
+   },
+   {
+    "bar": 32,
+    "beat": 2.0,
+    "dur": 0.25,
+    "midi": 43,
+    "syllable": "of"
+   }
+  ]
+ }
+}
